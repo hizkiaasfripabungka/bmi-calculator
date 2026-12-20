@@ -1,0 +1,125 @@
+body {
+    overflow-x: hidden;
+    font-family: Verdana;
+}
+#pop-up {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+#pop-up #popup-content {
+    background: #00809D;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+#popup-content {
+    color: white;
+}
+#popup-content h2 img {
+    height: 40px;
+}
+#popup-content p img {
+    height: 25px;
+}
+#popup-content button {
+    font-family: Tahoma;
+    font-weight: bold;
+    margin-top: 15px;
+    padding: 8px 16px;
+    background: #7ADAA5;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#popup-content a {
+    color: white;
+}
+#popup-content button:hover {
+    background-color: #666;
+}
+.form {
+    background-color: #00809D;
+    min-height: 375px;
+    padding: 20px;
+    border-radius: 10px;
+}
+.form a {
+    text-decoration: none;
+}
+.form p img {
+    height: 45px;
+    text-align: center;
+}
+.form a form p {
+    color: #FF894F;
+}
+input {
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
+    height: 30px;
+    box-sizing: border-box;
+}
+.form p {
+    font-weight: bold;
+    text-align: center;
+    color: white;
+}
+.submit input {
+    font-family: Tahoma;
+    font-weight: bold;
+    width: 100px;
+    height: 30px;
+    cursor: pointer;
+    background-color: #7ADAA5;
+    border-radius: 5px;
+}
+.submit input:hover {
+    background-color: #666;
+}
+footer {
+    text-align: center;
+}
+.footer-contact {
+    background-color: #00809D;
+    color: white;
+    padding: 10px;
+}
+.footer-contact a {
+    color: aqua;
+}
+.footer-contact a:hover {
+    font-weight: bold;
+}
+.footer-contact_image {
+    width: 20px;
+}
+.contact-image-highlight {
+    width: 25px;
+    margin-right: 10px;
+}
+.footer-contribution {
+    margin-top: 10px;
+}
+.footer-contribution_img {
+    width: 40px;
+    box-shadow: 0 2px 4px 1px #024150;
+}
+.footer-copyright {
+    color: white;
+    background-color: #024150;
+    padding: 10px;
+    text-align: center;
+    position: static;
+    bottom: 0px;
+    width: 100%;
+    /* margin-top: 50px; */
+    margin-bottom: 0;
+}
